@@ -1,0 +1,1331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>A Little Apology for Muntaha ❤️</title>
+    <meta
+      name="description"
+      content="Sometimes a simple sorry comes straight from the heart."
+    />
+    <meta name="theme-color" content="#070208" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='16' fill='%23070208'/%3E%3Cpath d='M32 50.5C32 50.5 13 38.6 13 24.8C13 18.7 17.8 14 23.6 14C27.2 14 30.3 15.9 32 18.7C33.7 15.9 36.8 14 40.4 14C46.2 14 51 18.7 51 24.8C51 38.6 32 50.5 32 50.5Z' fill='%23ff3e8a'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      :root {
+        --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          sans-serif;
+        --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      }
+
+      html,
+      body {
+        min-height: 100%;
+        min-height: 100dvh;
+        background-color: #050206;
+        color: #fff5f8;
+        margin: 0;
+        padding: 0;
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+        overscroll-behavior-y: contain;
+      }
+
+      .font-display {
+        font-family: var(--font-display);
+      }
+
+      .font-sans {
+        font-family: var(--font-sans);
+      }
+
+      .safe-stage-padding {
+        padding-top: max(1rem, env(safe-area-inset-top));
+        padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+        padding-left: max(1rem, env(safe-area-inset-left));
+        padding-right: max(1rem, env(safe-area-inset-right));
+      }
+
+      @keyframes letterReveal {
+        0% {
+          opacity: 0;
+          transform: translateY(14px) scale(0.92);
+          filter: blur(4px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+          filter: blur(0);
+        }
+      }
+
+      .animate-letter-reveal {
+        display: inline-block;
+        opacity: 0;
+        animation: letterReveal 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes textGlowPulse {
+        0%,
+        100% {
+          text-shadow:
+            0 0 12px rgba(255, 62, 138, 0.38),
+            0 0 28px rgba(225, 29, 72, 0.22);
+        }
+        50% {
+          text-shadow:
+            0 0 18px rgba(255, 105, 180, 0.62),
+            0 0 42px rgba(225, 29, 72, 0.38);
+        }
+      }
+
+      .animate-neon-breathe {
+        animation: textGlowPulse 3.6s ease-in-out infinite;
+      }
+
+      @keyframes shimmerFlow {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      .headline-gradient {
+        background: linear-gradient(
+          110deg,
+          #fff7fa 0%,
+          #ff9ecd 35%,
+          #ffffff 55%,
+          #ff4d94 85%,
+          #fff7fa 100%
+        );
+        background-size: 220% 220%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: shimmerFlow 6.5s ease-in-out infinite;
+      }
+
+      .apology-glass-card {
+        background: linear-gradient(
+          145deg,
+          rgba(38, 10, 26, 0.56) 0%,
+          rgba(19, 6, 22, 0.62) 100%
+        );
+        border: 1px solid rgba(255, 126, 182, 0.2);
+        box-shadow:
+          0 20px 50px rgba(0, 0, 0, 0.55),
+          inset 0 1px 0 rgba(255, 228, 240, 0.12);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+
+      @keyframes gentleFloat {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-5px);
+        }
+      }
+
+      .animate-gentle-float {
+        animation: gentleFloat 4.8s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .animate-letter-reveal {
+          animation: none;
+          opacity: 1;
+          transform: none;
+          filter: none;
+        }
+
+        .animate-neon-breathe,
+        .headline-gradient,
+        .animate-gentle-float {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- React & Babel Standalone -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+      const { useCallback, useEffect, useMemo, useRef, useState } = React;
+
+      const APOLOGY_CONFIG = {
+        recipientName: 'Muntaha',
+        senderName: 'MEHEDI HASAN',
+        headlinePrefix: "I'M SORRY",
+        headlineAccent: '❤️',
+        mainMessage:
+          "Muntaha, I'm truly sorry if I hurt you or made you feel bad. That was never what I wanted. I can't undo what happened, but I want you to know that your feelings matter to me. I hope you can forgive me when you're ready. ❤️",
+        secondaryMessage:
+          'Some people are too special to lose over a misunderstanding.',
+        finalMessage:
+          'No pressure, no expectations. Just a sincere apology from my heart. ❤️',
+        hugButtonLabel: 'A LITTLE HUG? 🤍',
+        replayButtonLabel: 'REPLAY ANIMATION ↻',
+        hugResponseMessage:
+          'Sending you a warm hug. Take all the time you need. 🤍',
+      };
+
+      const SCENE_TIMING = {
+        scene1DarkIntroEnd: 1500,
+        scene2FloatingHeartsEnd: 3500,
+        scene3MainHeartEnd: 5500,
+        scene4HeadlineEnd: 7800,
+        scene5MessageEnd: 12600,
+      };
+
+      const STAR_COLORS = ['#ffd6e7', '#ff85b3', '#d8b4fe', '#f9a8d4', '#fff5f8'];
+      const HEART_PALETTE = [
+        { color: '#ff4d94', glow: 'rgba(255, 77, 148, 0.38)' },
+        { color: '#ff7eb6', glow: 'rgba(255, 126, 182, 0.34)' },
+        { color: '#e11d48', glow: 'rgba(225, 29, 72, 0.36)' },
+        { color: '#c084fc', glow: 'rgba(192, 132, 252, 0.30)' },
+      ];
+      const PETAL_COLORS = [
+        'rgba(225, 29, 72, 0.62)',
+        'rgba(190, 18, 60, 0.58)',
+        'rgba(251, 113, 133, 0.55)',
+        'rgba(159, 18, 57, 0.6)',
+      ];
+
+      function drawHeartPath(ctx, x, y, size, rotation = 0, scaleX = 1) {
+        ctx.save();
+        ctx.translate(x, y);
+        if (rotation !== 0) ctx.rotate(rotation);
+        if (scaleX !== 1) ctx.scale(scaleX, 1);
+
+        const s = size;
+        ctx.beginPath();
+        ctx.moveTo(0, s * 0.34);
+        ctx.bezierCurveTo(-s * 0.08, -s * 0.14, -s * 0.92, -s * 0.18, -s * 0.92, s * 0.36);
+        ctx.bezierCurveTo(-s * 0.92, s * 0.82, -s * 0.34, s * 1.12, 0, s * 1.44);
+        ctx.bezierCurveTo(s * 0.34, s * 1.12, s * 0.92, s * 0.82, s * 0.92, s * 0.36);
+        ctx.bezierCurveTo(s * 0.92, -s * 0.18, s * 0.08, -s * 0.14, 0, s * 0.34);
+        ctx.closePath();
+        ctx.restore();
+      }
+
+      function drawNormalizedHeart(ctx, cx, cy, radius) {
+        const steps = 64;
+        ctx.beginPath();
+        for (let i = 0; i <= steps; i++) {
+          const t = (i / steps) * Math.PI * 2;
+          const hx = 16 * Math.pow(Math.sin(t), 3);
+          const hy = -(
+            13 * Math.cos(t) -
+            5 * Math.cos(2 * t) -
+            2 * Math.cos(3 * t) -
+            Math.cos(4 * t)
+          );
+          const px = cx + (hx / 17) * radius;
+          const py = cy + (hy / 17) * radius;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+      }
+
+      function clamp(v, min, max) {
+        return Math.max(min, Math.min(max, v));
+      }
+
+      function easeOutCubic(t) {
+        const p = clamp(t, 0, 1);
+        return 1 - Math.pow(1 - p, 3);
+      }
+
+      class CanvasApologyEngine {
+        constructor(canvas, reducedMotion) {
+          this.canvas = canvas;
+          const context = canvas.getContext('2d', { alpha: false });
+          if (!context) {
+            throw new Error('2D canvas context unavailable');
+          }
+          this.ctx = context;
+          this.width = 0;
+          this.height = 0;
+          this.dpr = 1;
+          this.rafId = null;
+          this.lastFrameTime = 0;
+          this.startTime = 0;
+          this.elapsedMs = 0;
+          this.reducedMotion = reducedMotion;
+          this.isPaused = false;
+
+          this.stars = [];
+          this.hearts = [];
+          this.petals = [];
+          this.orbitSparkles = [];
+          this.burstParticles = [];
+
+          this.anchorTarget = null;
+          this.currentHeartX = 0;
+          this.currentHeartY = 0;
+          this.currentHeartRadius = 64;
+
+          this.resize();
+          this.initParticles();
+        }
+
+        setReducedMotion(value) {
+          this.reducedMotion = value;
+        }
+
+        setAnchorTarget(target) {
+          this.anchorTarget = target;
+        }
+
+        resize() {
+          const rect = this.canvas.getBoundingClientRect();
+          this.width = Math.max(320, rect.width || window.innerWidth);
+          this.height = Math.max(480, rect.height || window.innerHeight);
+          this.dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+          this.canvas.width = Math.round(this.width * this.dpr);
+          this.canvas.height = Math.round(this.height * this.dpr);
+          this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+
+          if (this.currentHeartX === 0 && this.currentHeartY === 0) {
+            this.currentHeartX = this.width * 0.5;
+            this.currentHeartY = this.height * 0.48;
+            this.currentHeartRadius = clamp(Math.min(this.width, this.height) * 0.14, 46, 86);
+          }
+        }
+
+        initParticles() {
+          const areaFactor = clamp((this.width * this.height) / (390 * 844), 0.85, 1.9);
+          const starCount = Math.round(52 * areaFactor);
+          const heartCount = Math.round(15 * areaFactor);
+          const petalCount = Math.round(10 * areaFactor);
+          const orbitCount = 24;
+
+          this.stars = Array.from({ length: starCount }, (_, i) => ({
+            x: Math.random() * this.width,
+            y: Math.random() * this.height,
+            vx: (Math.random() - 0.5) * 8,
+            vy: -3 - Math.random() * 7,
+            size: 0.7 + Math.random() * 1.9,
+            baseAlpha: 0.22 + Math.random() * 0.65,
+            twinkleSpeed: 1.1 + Math.random() * 2.4,
+            phase: Math.random() * Math.PI * 2,
+            color: STAR_COLORS[i % STAR_COLORS.length],
+            isCrossSparkle: i % 7 === 0,
+          }));
+
+          this.hearts = Array.from({ length: heartCount }, () =>
+            this.createFloatingHeart(true)
+          );
+
+          this.petals = Array.from({ length: petalCount }, () =>
+            this.createPetal(true)
+          );
+
+          this.orbitSparkles = Array.from({ length: orbitCount }, (_, i) => ({
+            angle: (i / orbitCount) * Math.PI * 2 + Math.random() * 0.3,
+            speed: (i % 2 === 0 ? 1 : -0.75) * (0.28 + Math.random() * 0.32),
+            radiusScale: 1.28 + Math.random() * 0.55,
+            size: 1.1 + Math.random() * 2.1,
+            phase: Math.random() * Math.PI * 2,
+            color: i % 3 === 0 ? '#fff5f8' : i % 2 === 0 ? '#ff69b4' : '#d8b4fe',
+          }));
+        }
+
+        createFloatingHeart(scatterY = false) {
+          const palette =
+            HEART_PALETTE[Math.floor(Math.random() * HEART_PALETTE.length)];
+          const depth = 0.45 + Math.random() * 0.75;
+          return {
+            x: Math.random() * this.width,
+            y: scatterY
+              ? this.height * (0.25 + Math.random() * 0.9)
+              : this.height + 24 + Math.random() * 80,
+            vx: (Math.random() - 0.5) * 18,
+            vy: -(24 + Math.random() * 34) * depth,
+            size: (5 + Math.random() * 7.5) * depth,
+            rotation: (Math.random() - 0.5) * 0.5,
+            rotSpeed: (Math.random() - 0.5) * 0.45,
+            swayAmp: 10 + Math.random() * 18,
+            swayFreq: 0.7 + Math.random() * 1.1,
+            phase: Math.random() * Math.PI * 2,
+            alpha: 0.28 + depth * 0.42,
+            color: palette.color,
+            glowColor: palette.glow,
+            trail: [],
+          };
+        }
+
+        createPetal(scatterY = false) {
+          return {
+            x: Math.random() * this.width,
+            y: scatterY
+              ? Math.random() * this.height
+              : this.height + 20 + Math.random() * 60,
+            vx: (Math.random() - 0.42) * 20,
+            vy: -(16 + Math.random() * 22),
+            size: 4.5 + Math.random() * 4.5,
+            rotation: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.9,
+            flutterPhase: Math.random() * Math.PI * 2,
+            flutterSpeed: 1.5 + Math.random() * 1.5,
+            alpha: 0.25 + Math.random() * 0.35,
+            color: PETAL_COLORS[Math.floor(Math.random() * PETAL_COLORS.length)],
+          };
+        }
+
+        triggerHugBurst(originX, originY) {
+          const cx = originX ?? this.currentHeartX;
+          const cy = originY ?? this.currentHeartY;
+
+          const count = this.reducedMotion ? 16 : 42;
+          for (let i = 0; i < count; i++) {
+            const angle = (i / count) * Math.PI * 2 + (Math.random() - 0.5) * 0.35;
+            const speed = 75 + Math.random() * 190;
+            const isHeart = i % 2 === 0;
+            this.burstParticles.push({
+              x: cx + (Math.random() - 0.5) * 14,
+              y: cy + (Math.random() - 0.5) * 14,
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - 45,
+              gravity: isHeart ? -28 : 22,
+              drag: 0.965,
+              size: isHeart ? 5 + Math.random() * 5.5 : 1.8 + Math.random() * 2.4,
+              rotation: (Math.random() - 0.5) * 0.6,
+              rotSpeed: (Math.random() - 0.5) * 1.8,
+              life: 0,
+              maxLife: 1.6 + Math.random() * 1.4,
+              kind: isHeart ? 'heart' : 'spark',
+              color:
+                i % 4 === 0
+                  ? '#ffffff'
+                  : i % 3 === 0
+                    ? '#ff7eb6'
+                    : i % 2 === 0
+                      ? '#ff3e8a'
+                      : '#fda4af',
+            });
+          }
+
+          const extraFloating = this.reducedMotion ? 6 : 16;
+          for (let i = 0; i < extraFloating; i++) {
+            const heart = this.createFloatingHeart(false);
+            heart.x = cx + (Math.random() - 0.5) * Math.min(this.width * 0.72, 260);
+            heart.y = Math.min(this.height - 20, cy + 40 + Math.random() * 90);
+            heart.vy *= 1.25;
+            heart.alpha = 0.85;
+            this.hearts.push(heart);
+            if (this.hearts.length > 42) {
+              this.hearts.shift();
+            }
+          }
+        }
+
+        reset() {
+          this.startTime = performance.now();
+          this.lastFrameTime = this.startTime;
+          this.elapsedMs = 0;
+          this.burstParticles = [];
+          this.currentHeartX = this.width * 0.5;
+          this.currentHeartY = this.height * 0.48;
+          this.currentHeartRadius = clamp(Math.min(this.width, this.height) * 0.14, 46, 86);
+          this.initParticles();
+        }
+
+        start() {
+          if (this.rafId !== null) return;
+          this.startTime = performance.now() - this.elapsedMs;
+          this.lastFrameTime = performance.now();
+          const tick = (now) => {
+            this.rafId = requestAnimationFrame(tick);
+            if (this.isPaused) {
+              this.lastFrameTime = now;
+              return;
+            }
+            const dt = clamp((now - this.lastFrameTime) / 1000, 0.001, 0.05);
+            this.lastFrameTime = now;
+            this.elapsedMs = now - this.startTime;
+            this.render(dt, this.elapsedMs);
+          };
+          this.rafId = requestAnimationFrame(tick);
+        }
+
+        setPaused(paused) {
+          this.isPaused = paused;
+          if (!paused) {
+            this.lastFrameTime = performance.now();
+            this.startTime = this.lastFrameTime - this.elapsedMs;
+          }
+        }
+
+        destroy() {
+          if (this.rafId !== null) {
+            cancelAnimationFrame(this.rafId);
+            this.rafId = null;
+          }
+        }
+
+        render(dt, elapsedMs) {
+          const ctx = this.ctx;
+          const w = this.width;
+          const h = this.height;
+          const t = elapsedMs / 1000;
+          const motionScale = this.reducedMotion ? 0.25 : 1;
+
+          const introGlow = clamp(elapsedMs / SCENE_TIMING.scene1DarkIntroEnd, 0, 1);
+          const floatingHeartsAlpha = clamp(
+            (elapsedMs - SCENE_TIMING.scene1DarkIntroEnd * 0.85) / 1400,
+            0,
+            1
+          );
+          const mainHeartAlpha = clamp(
+            (elapsedMs - (SCENE_TIMING.scene2FloatingHeartsEnd - 700)) / 1400,
+            0,
+            1
+          );
+          const mainHeartScaleProgress = easeOutCubic(
+            (elapsedMs - SCENE_TIMING.scene2FloatingHeartsEnd) / 1200
+          );
+
+          const inLayoutPhase = elapsedMs >= SCENE_TIMING.scene3MainHeartEnd;
+          const defaultRadius = clamp(Math.min(w, h) * 0.145, 48, 88);
+          const targetX =
+            inLayoutPhase && this.anchorTarget ? this.anchorTarget.x : w * 0.5;
+          const targetY =
+            inLayoutPhase && this.anchorTarget ? this.anchorTarget.y : h * 0.47;
+          const targetRadius =
+            inLayoutPhase && this.anchorTarget
+              ? this.anchorTarget.radius
+              : defaultRadius;
+
+          const lerpFactor = clamp(dt * 4.2, 0.02, 0.22);
+          this.currentHeartX += (targetX - this.currentHeartX) * lerpFactor;
+          this.currentHeartY += (targetY - this.currentHeartY) * lerpFactor;
+          this.currentHeartRadius +=
+            (targetRadius - this.currentHeartRadius) * lerpFactor;
+
+          ctx.fillStyle = '#050206';
+          ctx.fillRect(0, 0, w, h);
+
+          if (introGlow > 0.01) {
+            const shiftX = Math.sin(t * 0.22 * motionScale) * w * 0.12;
+            const shiftY = Math.cos(t * 0.18 * motionScale) * h * 0.08;
+
+            const burgundyGrad = ctx.createRadialGradient(
+              w * 0.35 + shiftX,
+              h * 0.32 + shiftY,
+              0,
+              w * 0.35 + shiftX,
+              h * 0.32 + shiftY,
+              Math.max(w, h) * 0.72
+            );
+            burgundyGrad.addColorStop(0, `rgba(92, 12, 42, ${0.38 * introGlow})`);
+            burgundyGrad.addColorStop(0.5, `rgba(54, 8, 30, ${0.18 * introGlow})`);
+            burgundyGrad.addColorStop(1, 'rgba(5, 2, 6, 0)');
+            ctx.fillStyle = burgundyGrad;
+            ctx.fillRect(0, 0, w, h);
+
+            const purpleGrad = ctx.createRadialGradient(
+              w * 0.72 - shiftX * 0.8,
+              h * 0.68 - shiftY * 0.8,
+              0,
+              w * 0.72 - shiftX * 0.8,
+              h * 0.68 - shiftY * 0.8,
+              Math.max(w, h) * 0.7
+            );
+            purpleGrad.addColorStop(0, `rgba(58, 13, 74, ${0.34 * introGlow})`);
+            purpleGrad.addColorStop(0.55, `rgba(34, 6, 46, ${0.16 * introGlow})`);
+            purpleGrad.addColorStop(1, 'rgba(5, 2, 6, 0)');
+            ctx.fillStyle = purpleGrad;
+            ctx.fillRect(0, 0, w, h);
+          }
+
+          if (introGlow > 0.02) {
+            this.renderLightRays(ctx, t, introGlow, motionScale);
+          }
+
+          if (introGlow > 0.01) {
+            const bloomRadius = this.currentHeartRadius * (2.6 + 0.35 * introGlow);
+            const centerGlow = ctx.createRadialGradient(
+              this.currentHeartX,
+              this.currentHeartY,
+              0,
+              this.currentHeartX,
+              this.currentHeartY,
+              bloomRadius
+            );
+            centerGlow.addColorStop(0, `rgba(255, 62, 138, ${0.24 * introGlow})`);
+            centerGlow.addColorStop(0.45, `rgba(190, 18, 60, ${0.12 * introGlow})`);
+            centerGlow.addColorStop(1, 'rgba(5, 2, 6, 0)');
+            ctx.fillStyle = centerGlow;
+            ctx.beginPath();
+            ctx.arc(this.currentHeartX, this.currentHeartY, bloomRadius, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          this.renderStars(ctx, dt, t, introGlow, motionScale);
+
+          if (floatingHeartsAlpha > 0.01) {
+            this.renderPetals(ctx, dt, t, floatingHeartsAlpha, motionScale);
+            this.renderFloatingHearts(ctx, dt, t, floatingHeartsAlpha, motionScale);
+          }
+
+          if (mainHeartAlpha > 0.01) {
+            this.renderHeroHeart(
+              ctx,
+              dt,
+              t,
+              mainHeartAlpha,
+              mainHeartScaleProgress,
+              motionScale
+            );
+          }
+
+          if (this.burstParticles.length > 0) {
+            this.renderBurstParticles(ctx, dt);
+          }
+        }
+
+        renderLightRays(ctx, t, introGlow, motionScale) {
+          const cx = this.currentHeartX;
+          const cy = this.currentHeartY;
+          const maxLen = Math.max(this.width, this.height) * 0.72 * (0.45 + 0.55 * introGlow);
+          const rayCount = 7;
+
+          ctx.save();
+          ctx.globalCompositeOperation = 'lighter';
+          for (let i = 0; i < rayCount; i++) {
+            const baseAngle = (i / rayCount) * Math.PI * 2;
+            const angle =
+              baseAngle +
+              t * 0.05 * motionScale +
+              Math.sin(t * 0.35 * motionScale + i) * 0.06;
+            const spread = 0.14 + (i % 2) * 0.07;
+            const rayAlpha =
+              (0.032 + 0.016 * Math.sin(t * 0.8 + i * 1.3)) * introGlow;
+
+            const grad = ctx.createRadialGradient(cx, cy, 8, cx, cy, maxLen);
+            grad.addColorStop(
+              0,
+              i % 2 === 0
+                ? `rgba(255, 62, 138, ${rayAlpha * 1.4})`
+                : `rgba(192, 132, 252, ${rayAlpha * 1.2})`
+            );
+            grad.addColorStop(0.55, `rgba(225, 29, 72, ${rayAlpha * 0.45})`);
+            grad.addColorStop(1, 'rgba(5, 2, 6, 0)');
+
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.moveTo(cx, cy);
+            ctx.arc(cx, cy, maxLen, angle - spread, angle + spread);
+            ctx.closePath();
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        renderStars(ctx, dt, t, introGlow, motionScale) {
+          const fadeIn = clamp(introGlow * 1.25, 0, 1);
+          for (let i = 0; i < this.stars.length; i++) {
+            const s = this.stars[i];
+            s.x += s.vx * dt * motionScale;
+            s.y += s.vy * dt * motionScale;
+
+            if (s.y < -10) {
+              s.y = this.height + 10;
+              s.x = Math.random() * this.width;
+            }
+            if (s.x < -10) s.x = this.width + 10;
+            if (s.x > this.width + 10) s.x = -10;
+
+            const twinkle =
+              0.52 + 0.48 * Math.sin(t * s.twinkleSpeed * motionScale + s.phase);
+            const alpha = s.baseAlpha * twinkle * fadeIn;
+
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = s.color;
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
+            ctx.fill();
+
+            if (s.isCrossSparkle && twinkle > 0.78) {
+              const arm = s.size * 3.1;
+              ctx.strokeStyle = s.color;
+              ctx.lineWidth = 0.8;
+              ctx.beginPath();
+              ctx.moveTo(s.x - arm, s.y);
+              ctx.lineTo(s.x + arm, s.y);
+              ctx.moveTo(s.x, s.y - arm);
+              ctx.lineTo(s.x, s.y + arm);
+              ctx.stroke();
+            }
+            ctx.restore();
+          }
+        }
+
+        renderPetals(ctx, dt, t, alphaEnv, motionScale) {
+          for (let i = 0; i < this.petals.length; i++) {
+            const p = this.petals[i];
+            p.x += (p.vx + Math.sin(t * 0.7 + p.flutterPhase) * 10) * dt * motionScale;
+            p.y += p.vy * dt * motionScale;
+            p.rotation += p.rotSpeed * dt * motionScale;
+            p.flutterPhase += p.flutterSpeed * dt * motionScale;
+
+            if (p.y < -28 || p.x < -40 || p.x > this.width + 40) {
+              Object.assign(p, this.createPetal(false));
+            }
+
+            const flutterScale = 0.55 + 0.45 * Math.sin(p.flutterPhase);
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rotation);
+            ctx.scale(flutterScale, 1);
+            ctx.globalAlpha = p.alpha * alphaEnv;
+            ctx.fillStyle = p.color;
+
+            ctx.beginPath();
+            ctx.moveTo(0, -p.size);
+            ctx.bezierCurveTo(
+              p.size * 0.9,
+              -p.size * 0.6,
+              p.size * 0.85,
+              p.size * 0.7,
+              0,
+              p.size
+            );
+            ctx.bezierCurveTo(
+              -p.size * 0.75,
+              p.size * 0.55,
+              -p.size * 0.85,
+              -p.size * 0.55,
+              0,
+              -p.size
+            );
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+          }
+        }
+
+        renderFloatingHearts(ctx, dt, t, alphaEnv, motionScale) {
+          for (let i = 0; i < this.hearts.length; i++) {
+            const fh = this.hearts[i];
+            const sway =
+              Math.cos(t * fh.swayFreq * motionScale + fh.phase) * fh.swayAmp;
+            fh.x += (fh.vx + sway) * dt * motionScale;
+            fh.y += fh.vy * dt * motionScale;
+            fh.rotation += fh.rotSpeed * dt * motionScale;
+
+            fh.trail.push({ x: fh.x, y: fh.y });
+            if (fh.trail.length > 6) fh.trail.shift();
+
+            if (fh.y < -36) {
+              Object.assign(fh, this.createFloatingHeart(false));
+              continue;
+            }
+
+            for (let j = 0; j < fh.trail.length - 1; j++) {
+              const pt = fh.trail[j];
+              const ratio = (j + 1) / fh.trail.length;
+              ctx.save();
+              ctx.globalAlpha = fh.alpha * alphaEnv * ratio * 0.18;
+              ctx.fillStyle = fh.color;
+              ctx.beginPath();
+              ctx.arc(pt.x, pt.y + fh.size * 0.4, fh.size * 0.34 * ratio, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.restore();
+            }
+
+            ctx.save();
+            ctx.globalAlpha = fh.alpha * alphaEnv * 0.45;
+            ctx.fillStyle = fh.glowColor;
+            ctx.beginPath();
+            ctx.arc(fh.x, fh.y + fh.size * 0.45, fh.size * 1.45, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+
+            ctx.save();
+            ctx.globalAlpha = fh.alpha * alphaEnv;
+            ctx.fillStyle = fh.color;
+            drawHeartPath(ctx, fh.x, fh.y, fh.size, fh.rotation);
+            ctx.fill();
+            ctx.restore();
+          }
+        }
+
+        renderHeroHeart(ctx, dt, t, alphaEnv, scaleProgress, motionScale) {
+          const cx = this.currentHeartX;
+          const cy = this.currentHeartY;
+
+          const beatCycle = (t * 1.08) % 1;
+          let pulse = 1;
+          if (!this.reducedMotion) {
+            const lub = Math.exp(-Math.pow((beatCycle - 0.14) / 0.065, 2));
+            const dub = Math.exp(-Math.pow((beatCycle - 0.3) / 0.075, 2)) * 0.62;
+            pulse = 1 + (lub + dub) * 0.075;
+          }
+
+          const baseScale = 0.52 + 0.48 * scaleProgress;
+          const r = this.currentHeartRadius * baseScale * pulse;
+
+          ctx.save();
+          ctx.globalAlpha = alphaEnv;
+
+          const ringRadius = this.currentHeartRadius * (1.38 + 0.08 * scaleProgress);
+          if (scaleProgress > 0.05) {
+            ctx.save();
+            ctx.globalAlpha = alphaEnv * clamp(scaleProgress * 1.2, 0, 1);
+
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate(t * 0.28 * motionScale);
+            ctx.strokeStyle = 'rgba(255, 105, 180, 0.48)';
+            ctx.lineWidth = 1.5;
+            ctx.setLineDash([
+              ringRadius * 0.65,
+              ringRadius * 0.35,
+              ringRadius * 0.2,
+              ringRadius * 0.3,
+            ]);
+            ctx.beginPath();
+            ctx.arc(0, 0, ringRadius, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate(-t * 0.2 * motionScale);
+            ctx.strokeStyle = 'rgba(216, 180, 254, 0.34)';
+            ctx.lineWidth = 1;
+            ctx.setLineDash([4, 10]);
+            ctx.beginPath();
+            ctx.arc(0, 0, ringRadius * 0.87, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+
+            for (let i = 0; i < this.orbitSparkles.length; i++) {
+              const sp = this.orbitSparkles[i];
+              sp.angle += sp.speed * dt * motionScale;
+              const orbitR = this.currentHeartRadius * sp.radiusScale;
+              const sx = cx + Math.cos(sp.angle) * orbitR;
+              const sy = cy + Math.sin(sp.angle) * orbitR * 0.94;
+              const glint = 0.35 + 0.65 * Math.sin(t * 2.6 + sp.phase);
+
+              ctx.save();
+              ctx.globalAlpha = alphaEnv * scaleProgress * glint * 0.85;
+              ctx.fillStyle = sp.color;
+              ctx.beginPath();
+              ctx.arc(sx, sy, sp.size, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.restore();
+            }
+            ctx.restore();
+          }
+
+          const heartbeatGlow = ctx.createRadialGradient(
+            cx,
+            cy,
+            r * 0.15,
+            cx,
+            cy,
+            r * 2.15
+          );
+          heartbeatGlow.addColorStop(
+            0,
+            `rgba(255, 62, 138, ${0.38 * (0.85 + (pulse - 1) * 3)})`
+          );
+          heartbeatGlow.addColorStop(0.5, 'rgba(225, 29, 72, 0.16)');
+          heartbeatGlow.addColorStop(1, 'rgba(5, 2, 6, 0)');
+          ctx.fillStyle = heartbeatGlow;
+          ctx.beginPath();
+          ctx.arc(cx, cy, r * 2.15, 0, Math.PI * 2);
+          ctx.fill();
+
+          const fillGrad = ctx.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
+          fillGrad.addColorStop(0, 'rgba(255, 133, 179, 0.32)');
+          fillGrad.addColorStop(0.5, 'rgba(255, 62, 138, 0.24)');
+          fillGrad.addColorStop(1, 'rgba(225, 29, 72, 0.30)');
+          drawNormalizedHeart(ctx, cx, cy, r);
+          ctx.fillStyle = fillGrad;
+          ctx.fill();
+
+          ctx.lineJoin = 'round';
+          ctx.lineCap = 'round';
+
+          drawNormalizedHeart(ctx, cx, cy, r);
+          ctx.strokeStyle = 'rgba(255, 62, 138, 0.26)';
+          ctx.lineWidth = 9;
+          ctx.stroke();
+
+          drawNormalizedHeart(ctx, cx, cy, r);
+          ctx.strokeStyle = 'rgba(255, 105, 180, 0.58)';
+          ctx.lineWidth = 4;
+          ctx.stroke();
+
+          const coreGrad = ctx.createLinearGradient(cx, cy - r, cx, cy + r);
+          coreGrad.addColorStop(0, '#fff5f8');
+          coreGrad.addColorStop(0.45, '#ff69b4');
+          coreGrad.addColorStop(1, '#e11d48');
+          drawNormalizedHeart(ctx, cx, cy, r);
+          ctx.strokeStyle = coreGrad;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          const innerBreath = 0.72 + Math.sin(t * 2.2 * motionScale) * 0.03;
+          drawNormalizedHeart(ctx, cx, cy, r * innerBreath);
+          ctx.strokeStyle = 'rgba(255, 214, 231, 0.32)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.restore();
+        }
+
+        renderBurstParticles(ctx, dt) {
+          const alive = [];
+          for (let i = 0; i < this.burstParticles.length; i++) {
+            const p = this.burstParticles[i];
+            p.life += dt;
+            if (p.life >= p.maxLife) continue;
+
+            p.vx *= p.drag;
+            p.vy = p.vy * p.drag + p.gravity * dt;
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+            p.rotation += p.rotSpeed * dt;
+
+            const progress = p.life / p.maxLife;
+            const alpha =
+              progress < 0.15 ? progress / 0.15 : 1 - (progress - 0.15) / 0.85;
+
+            ctx.save();
+            ctx.globalAlpha = clamp(alpha, 0, 1);
+            ctx.fillStyle = p.color;
+            if (p.kind === 'heart') {
+              drawHeartPath(ctx, p.x, p.y, p.size, p.rotation);
+              ctx.fill();
+            } else {
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.restore();
+
+            alive.push(p);
+          }
+          this.burstParticles = alive;
+        }
+      }
+
+      function getSceneFromElapsed(ms) {
+        if (ms < SCENE_TIMING.scene1DarkIntroEnd) return 1;
+        if (ms < SCENE_TIMING.scene2FloatingHeartsEnd) return 2;
+        if (ms < SCENE_TIMING.scene3MainHeartEnd) return 3;
+        if (ms < SCENE_TIMING.scene4HeadlineEnd) return 4;
+        if (ms < SCENE_TIMING.scene5MessageEnd) return 5;
+        return 6;
+      }
+
+      function App() {
+        const canvasRef = useRef(null);
+        const engineRef = useRef(null);
+        const heartSlotRef = useRef(null);
+        const scrollRootRef = useRef(null);
+        const hugButtonRef = useRef(null);
+
+        const [replayCount, setReplayCount] = useState(0);
+        const [elapsedMs, setElapsedMs] = useState(0);
+        const [hugSent, setHugSent] = useState(false);
+        const [hugCount, setHugCount] = useState(0);
+        const [reducedMotion, setReducedMotion] = useState(() =>
+          typeof window !== 'undefined'
+            ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+            : false
+        );
+
+        const scene = useMemo(() => getSceneFromElapsed(elapsedMs), [elapsedMs]);
+        const mainWords = useMemo(
+          () => APOLOGY_CONFIG.mainMessage.split(' '),
+          []
+        );
+        const headlineChars = useMemo(
+          () => Array.from(APOLOGY_CONFIG.headlinePrefix),
+          []
+        );
+
+        const syncHeartAnchor = useCallback(() => {
+          const engine = engineRef.current;
+          const slot = heartSlotRef.current;
+          if (!engine || !slot) return;
+
+          const rect = slot.getBoundingClientRect();
+          if (rect.width <= 0 || rect.height <= 0) return;
+
+          const radius = Math.max(30, Math.min(rect.width, rect.height) * 0.34);
+          engine.setAnchorTarget({
+            x: rect.left + rect.width / 2,
+            y: rect.top + rect.height / 2,
+            radius,
+          });
+        }, []);
+
+        useEffect(() => {
+          const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+          const onChange = (event) => {
+            setReducedMotion(event.matches);
+            engineRef.current?.setReducedMotion(event.matches);
+          };
+          mediaQuery.addEventListener('change', onChange);
+          return () => mediaQuery.removeEventListener('change', onChange);
+        }, []);
+
+        useEffect(() => {
+          const canvas = canvasRef.current;
+          if (!canvas) return;
+
+          const engine = new CanvasApologyEngine(canvas, reducedMotion);
+          engineRef.current = engine;
+          syncHeartAnchor();
+          engine.start();
+
+          const handleResize = () => {
+            engine.resize();
+            syncHeartAnchor();
+          };
+
+          const handleVisibility = () => {
+            engine.setPaused(document.hidden);
+          };
+
+          window.addEventListener('resize', handleResize);
+          window.addEventListener('orientationchange', handleResize);
+          document.addEventListener('visibilitychange', handleVisibility);
+
+          const resizeObserver =
+            typeof ResizeObserver !== 'undefined'
+              ? new ResizeObserver(() => {
+                  syncHeartAnchor();
+                })
+              : null;
+
+          if (resizeObserver && heartSlotRef.current) {
+            resizeObserver.observe(heartSlotRef.current);
+          }
+
+          return () => {
+            window.removeEventListener('resize', handleResize);
+            window.removeEventListener('orientationchange', handleResize);
+            document.removeEventListener('visibilitychange', handleVisibility);
+            resizeObserver?.disconnect();
+            engine.destroy();
+            engineRef.current = null;
+          };
+        }, []);
+
+        useEffect(() => {
+          const root = scrollRootRef.current;
+          if (!root) return;
+          const onScroll = () => syncHeartAnchor();
+          root.addEventListener('scroll', onScroll, { passive: true });
+          return () => root.removeEventListener('scroll', onScroll);
+        }, [syncHeartAnchor]);
+
+        useEffect(() => {
+          const start = performance.now();
+          let frameId = 0;
+
+          const updateTimeline = (now) => {
+            const nextElapsed = now - start;
+            setElapsedMs(nextElapsed);
+            if (nextElapsed < SCENE_TIMING.scene5MessageEnd + 600) {
+              frameId = requestAnimationFrame(updateTimeline);
+            }
+          };
+
+          frameId = requestAnimationFrame(updateTimeline);
+          return () => cancelAnimationFrame(frameId);
+        }, [replayCount]);
+
+        useEffect(() => {
+          if (scene >= 4) {
+            syncHeartAnchor();
+          }
+        }, [scene, syncHeartAnchor]);
+
+        const messageRevealStart = SCENE_TIMING.scene4HeadlineEnd;
+        const mainMessageDuration = 2900;
+        const mainMessageProgress = Math.max(
+          0,
+          Math.min(1, (elapsedMs - messageRevealStart) / mainMessageDuration)
+        );
+        const revealedWordCount = reducedMotion
+          ? scene >= 5
+            ? mainWords.length
+            : 0
+          : Math.floor(mainMessageProgress * mainWords.length);
+
+        const showHeadline = scene >= 4;
+        const showRecipient = elapsedMs >= SCENE_TIMING.scene3MainHeartEnd + 950;
+        const showCard = scene >= 5;
+        const showSecondary = elapsedMs >= messageRevealStart + 2800;
+        const showFinal = elapsedMs >= messageRevealStart + 3800;
+        const showActions = scene >= 6;
+
+        const handleSendHug = () => {
+          setHugSent(true);
+          setHugCount((c) => c + 1);
+
+          const engine = engineRef.current;
+          if (engine) {
+            const btnRect = hugButtonRef.current?.getBoundingClientRect();
+            if (btnRect) {
+              engine.triggerHugBurst(
+                btnRect.left + btnRect.width / 2,
+                btnRect.top + btnRect.height / 2
+              );
+            }
+            engine.triggerHugBurst();
+          }
+        };
+
+        const handleReplay = () => {
+          setHugSent(false);
+          setHugCount(0);
+          setElapsedMs(0);
+          setReplayCount((prev) => prev + 1);
+          engineRef.current?.reset();
+          syncHeartAnchor();
+          scrollRootRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        return (
+          <div className="relative min-h-screen min-h-[100dvh] w-full overflow-x-hidden bg-[#050206] text-[#fff5f8] select-none">
+            <canvas
+              ref={canvasRef}
+              aria-hidden="true"
+              className="pointer-events-none fixed inset-0 h-full w-full"
+            />
+
+            <div
+              aria-hidden="true"
+              className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_center,transparent_38%,rgba(4,1,5,0.58)_100%)]"
+            />
+
+            <main
+              ref={scrollRootRef}
+              className="safe-stage-padding relative z-10 flex min-h-screen min-h-[100dvh] w-full flex-col items-center overflow-y-auto"
+            >
+              <div className="my-auto mx-auto flex w-full max-w-xl flex-col items-center py-2 sm:py-6 md:max-w-2xl">
+                <div
+                  ref={heartSlotRef}
+                  aria-hidden="true"
+                  className="mb-2 h-24 w-24 shrink-0 sm:mb-4 sm:h-36 sm:w-36 md:h-40 md:w-40"
+                />
+
+                <header
+                  key={`headline-${replayCount}`}
+                  className={`w-full text-center transition-all duration-700 ease-out ${
+                    showHeadline
+                      ? 'translate-y-0 opacity-100'
+                      : 'pointer-events-none translate-y-4 opacity-0'
+                  }`}
+                >
+                  <h1
+                    aria-label={`${APOLOGY_CONFIG.headlinePrefix}, ${APOLOGY_CONFIG.recipientName}`}
+                    className="mx-auto text-balance font-sans text-[1.72rem] font-semibold tracking-[0.18em] sm:text-4xl md:text-[2.75rem]"
+                  >
+                    {showHeadline &&
+                      headlineChars.map((char, index) => (
+                        <span
+                          key={`${replayCount}-char-${index}`}
+                          className="animate-letter-reveal headline-gradient"
+                          style={{
+                            animationDelay: `${index * 65}ms`,
+                          }}
+                        >
+                          {char === ' ' ? ' ' : char}
+                        </span>
+                      ))}
+                  </h1>
+
+                  <div
+                    className={`mt-1 flex items-center justify-center gap-2 transition-all duration-700 ease-out sm:mt-2 ${
+                      showRecipient
+                        ? 'translate-y-0 opacity-100'
+                        : 'translate-y-3 opacity-0'
+                    }`}
+                  >
+                    <span className="font-display animate-neon-breathe text-[1.7rem] font-semibold tracking-[0.14em] text-[#ffe4ef] uppercase sm:text-4xl md:text-5xl">
+                      {APOLOGY_CONFIG.recipientName}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="animate-gentle-float text-xl sm:text-3xl"
+                    >
+                      {APOLOGY_CONFIG.headlineAccent}
+                    </span>
+                  </div>
+                </header>
+
+                <section
+                  aria-label="Personal apology message"
+                  className={`mt-3.5 w-full transition-all duration-700 ease-out sm:mt-6 ${
+                    showCard
+                      ? 'translate-y-0 opacity-100'
+                      : 'pointer-events-none translate-y-5 opacity-0'
+                  }`}
+                >
+                  <div className="apology-glass-card rounded-3xl px-4 py-4 sm:px-8 sm:py-7">
+                    <p className="text-[0.91rem] leading-[1.64] font-normal text-[#fce7f0]/95 sm:text-base sm:leading-[1.78]">
+                      {mainWords.map((word, index) => {
+                        const isVisible = index < revealedWordCount;
+                        return (
+                          <span key={`${replayCount}-word-${index}`}>
+                            <span
+                              className={`inline-block transition-all duration-500 ease-out ${
+                                isVisible
+                                  ? 'translate-y-0 opacity-100'
+                                  : 'translate-y-1 opacity-0'
+                              }`}
+                            >
+                              {word}
+                            </span>
+                            {index < mainWords.length - 1 ? ' ' : ''}
+                          </span>
+                        );
+                      })}
+                    </p>
+
+                    <div
+                      aria-hidden="true"
+                      className={`my-3 h-px w-full bg-gradient-to-r from-transparent via-[#ff7eb6]/30 to-transparent transition-opacity duration-700 sm:my-4 ${
+                        showSecondary ? 'opacity-100' : 'opacity-0'
+                      }`}
+                    />
+
+                    <p
+                      className={`font-display text-center text-[0.94rem] italic leading-relaxed text-[#f9a8d4] transition-all duration-700 ease-out sm:text-lg ${
+                        showSecondary
+                          ? 'translate-y-0 opacity-100'
+                          : 'translate-y-2 opacity-0'
+                      }`}
+                    >
+                      “{APOLOGY_CONFIG.secondaryMessage}”
+                    </p>
+
+                    <div
+                      className={`mt-3 text-center transition-all duration-700 ease-out sm:mt-4 ${
+                        showFinal
+                          ? 'translate-y-0 opacity-100'
+                          : 'translate-y-2 opacity-0'
+                      }`}
+                    >
+                      <p className="text-xs font-light leading-relaxed tracking-wide text-[#f3d4e3]/85 sm:text-sm">
+                        {APOLOGY_CONFIG.finalMessage}
+                      </p>
+                      <p className="font-display mt-2 text-sm tracking-wider text-[#ff9ecd]/90 sm:mt-2.5 sm:text-base">
+                        — {APOLOGY_CONFIG.senderName}
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <section
+                  aria-label="Response actions"
+                  className={`mt-4 flex w-full flex-col items-center transition-all duration-700 ease-out sm:mt-6 ${
+                    showActions
+                      ? 'translate-y-0 opacity-100'
+                      : 'pointer-events-none translate-y-4 opacity-0'
+                  }`}
+                >
+                  <div className="flex w-full flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-center sm:gap-4">
+                    <button
+                      ref={hugButtonRef}
+                      type="button"
+                      onClick={handleSendHug}
+                      disabled={!showActions}
+                      className="min-h-[48px] w-full shrink-0 cursor-pointer whitespace-nowrap rounded-2xl bg-gradient-to-r from-[#e11d48] via-[#ff3e8a] to-[#be185d] px-6 py-3 text-sm font-medium tracking-[0.06em] text-white shadow-[0_8px_28px_rgba(255,62,138,0.38)] transition-all duration-200 hover:brightness-110 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff7eb6] sm:w-auto"
+                    >
+                      {APOLOGY_CONFIG.hugButtonLabel}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={handleReplay}
+                      disabled={!showActions}
+                      className="min-h-[48px] w-full shrink-0 cursor-pointer whitespace-nowrap rounded-2xl border border-[#ff9ecd]/25 bg-[#1b0816]/70 px-6 py-3 text-sm font-medium tracking-[0.06em] text-[#ffe4ef] backdrop-blur-md transition-all duration-200 hover:border-[#ff7eb6]/50 hover:bg-[#2a0c21]/80 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff7eb6] sm:w-auto"
+                    >
+                      {APOLOGY_CONFIG.replayButtonLabel}
+                    </button>
+                  </div>
+
+                  <div
+                    aria-live="polite"
+                    className={`mt-3 w-full text-center transition-all duration-500 ease-out sm:mt-4 ${
+                      hugSent
+                        ? 'min-h-[2.75rem] translate-y-0 opacity-100'
+                        : 'pointer-events-none h-0 overflow-hidden translate-y-2 opacity-0'
+                    }`}
+                  >
+                    {hugSent && (
+                      <p
+                        key={`hug-${hugCount}`}
+                        className="inline-block rounded-2xl border border-[#ffe4ef]/20 bg-[#2a091d]/65 px-5 py-2.5 text-sm font-normal leading-relaxed text-[#fff5f8] shadow-[0_6px_24px_rgba(255,62,138,0.22)] backdrop-blur-md"
+                      >
+                        {APOLOGY_CONFIG.hugResponseMessage}
+                      </p>
+                    )}
+                  </div>
+                </section>
+              </div>
+            </main>
+          </div>
+        );
+      }
+
+      const root = ReactDOM.createRoot(document.getElementById('root'));
+      root.render(<App />);
+    </script>
+  </body>
+</html>
